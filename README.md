@@ -36,4 +36,4 @@ Found an error, a broken link or something unclear? Please open an issue describ
 
 ## Acknowledgements
 
-This repository is a fork of [Ayla-hmadi/Your-Path-to-Software-Engineering](https://github.com/Ayla-hmadi/Your-Path-to-Software-Engineering). Thank you to the original author and contributors for creating and sharing this guide.
+Thank you to everyone who has created, contributed to and shared this guide.
