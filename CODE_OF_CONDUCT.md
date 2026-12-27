@@ -20,6 +20,6 @@ We want everyone who uses or contributes to this project to feel welcome, respec
 
 ## Reporting
 
-If you experience or witness unacceptable behaviour, please report it to the repository maintainer through their [GitHub profile](https://github.com/AbuSufian777). Reports will be reviewed promptly and handled as discreetly as possible.
+If you experience or witness unacceptable behaviour, please report it to the repository maintainers through GitHub. Reports will be reviewed promptly and handled as discreetly as possible.
 
 Maintainers may edit or remove comments, commits, issues and pull requests that do not align with this Code of Conduct, and may restrict participation by anyone who repeatedly breaches it.
